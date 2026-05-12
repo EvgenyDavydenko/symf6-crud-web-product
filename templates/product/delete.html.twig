@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Товары{% endblock %}
+
+{% block body %}
+<h1>Удалить товар</h1>
+
+<p>Вы точно хотите удалить?</p>
+
+<form method="post">
+
+    <button>Да</button>
+
+    <a href="{{ path('product_show', {'id': id}) }}">Нет</a>
+
+</form>
+
+{% endblock %}

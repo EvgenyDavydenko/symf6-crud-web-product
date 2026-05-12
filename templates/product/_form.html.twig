@@ -1,0 +1,14 @@
+{{ form_start(form, {'attr': {'novalidate': 'novalidate'}}) }}
+    
+    <div class="row">
+        <div class="col-md-4">
+            {{ form_row(form.name) }}
+            {{ form_row(form.description) }}
+            {{ form_row(form.price) }}
+        </div>
+    </div>
+    <div class="text-center">
+        {{ form_widget(form.save, {'label': 'Сохранить'}) }}
+    </div>
+    
+{{ form_end(form) }}

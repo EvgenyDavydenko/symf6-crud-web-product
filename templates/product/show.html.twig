@@ -1,0 +1,29 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Товары{% endblock %}
+
+{% block body %}
+<h1>Список продуктов</h1>
+
+<table>
+    <tbody>
+        <tr>
+            <th>Название</th>
+            <td>{{ product.name }}</td>
+        </tr>
+        <tr>
+            <th>Описание</th>
+            <td>{{ product.description }}</td>
+        </tr>
+        <tr>
+            <th>Цена</th>
+            <td>{{ product.price }}</td>
+        </tr>
+    </tbody>
+</table>
+
+<a href="{{ path('product_edit', {'id': product.id}) }}">Редактировать</a>
+
+<a href="{{ path('product_delete', {'id': product.id}) }}">Удалить</a>
+
+{% endblock %}
